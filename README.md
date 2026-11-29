@@ -137,6 +137,6 @@ biker-ai/
 
 Para permitir a execução, testes automatizados e avaliação local sem necessidade de banco em nuvem inicial:
 
-- O repositório inclui registros **100% fictícios** de exemplo em `users_db.json` e no modelo `users_db.example.json`.
+- O repositório inclui registros **100% fictícios** de exemplo em `users_db.example.json`. O `users_db.json` é o banco local de desenvolvimento e fica fora do git (`.gitignore`); para começar com os dados de exemplo, copie o modelo: `cp users_db.example.json users_db.json`.
 - Nenhum dado pessoal real ou de produção está presente no repositório.
 - As senhas dos registros de teste utilizam formato criptográfico `salt:hash` gerado por PBKDF2
